@@ -1,4 +1,0 @@
-Добавь сюда файлы шрифтов:
-- Obrazec2.0.woff2 или Obrazec2.0.otf
-- MonplesirScript.woff2 или MonplesirScript.ttf
-Сайт подключает их через @font-face. Пока файлы отсутствуют, используются резервные шрифты.
